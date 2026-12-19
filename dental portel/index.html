@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belleville Dental | Complete Dental Care</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="logo">
+        <span class="tooth">🦷</span>
+        <div>
+            <h2>Belleville Dental</h2>
+            <small>Your Smile, Our Priority</small>
+        </div>
+    </div>
+
+    <div class="visitor">
+        Visitors: <span id="visitorCount">0</span>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav id="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#professional">Professional Education</a>
+        <a href="#patient">Patient Education</a>
+        <a href="#research">Research</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Beautiful Smile, Healthy Life!</h1>
+        <p>
+            Welcome to Belleville Dental. Discover professional
+            dental education, oral health tips and quality dental products.
+        </p>
+        <a href="#patient" class="btn">Explore Dental Care</a>
+          <a href="#contact" class="btn">BOOK APPOINTMENT</a>
+    </div>
+</section>
+
+<!-- PROFESSIONAL EDUCATION -->
+
+<section id="professional" class="section">
+    <h2>Professional Education</h2>
+    <p class="subtitle">Improve your dental knowledge and professional skills.</p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>📚 Dental Courses</h3>
+            <p>Learn about dentistry through educational courses.</p>
+            <button onclick="window.location.href='courses.html'">Explore</button>
+        </div>
+
+        <div class="card">
+            <h3>👨‍⚕️ Faculty Resources</h3>
+            <p>Educational material and resources for teachers.</p>
+            <button onclick="window.location.href='faculty.html'">Explore</button>
+        </div>
+
+        <div class="card">
+            <h3>🎓 Student Resources</h3>
+            <p>Helpful notes and learning material for students.</p>
+            <button onclick="window.location.href='students.html'">Explore</button>
+        </div>
+
+        <div class="card">
+            <h3>📝 Case Studies</h3>
+            <p>Explore dental cases and their solutions.</p>
+            <button onclick="window.location.href='cases.html'">Explore</button>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- PATIENT EDUCATION -->
+<section id="patient" class="section light">
+    <h2>Patient Education</h2>
+    <p class="subtitle">Take care of your teeth with these simple tips.</p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>🪥 Brushing</h3>
+            <p>Brush your teeth twice daily using fluoride toothpaste.</p>
+        </div>
+
+        <div class="card">
+            <h3>😁 Healthy Gums</h3>
+            <p>Maintain healthy gums with proper oral hygiene.</p>
+        </div>
+
+        <div class="card">
+            <h3>🍎 Healthy Diet</h3>
+            <p>Eat healthy food and reduce sugary snacks.</p>
+        </div>
+
+        <div class="card">
+            <h3>🦷 Dental Checkup</h3>
+            <p>Visit a dental professional regularly.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- RESEARCH -->
+
+<section id="research" class="section">
+    <h2>Research & Media Library</h2>
+    <p class="subtitle">Explore dental research and educational resources.</p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>🔬 Dental Research</h3>
+            <p>Learn about dental health research and discoveries.</p>
+            <button onclick="window.location.href='research.html'">
+                Read More
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>🎥 Video Library</h3>
+            <p>Watch educational videos about dental care.</p>
+            <button onclick="window.location.href='videos.html'">
+                Watch
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>📄 Documents</h3>
+            <p>Access helpful dental education documents.</p>
+            <button onclick="window.location.href='documents.html'">
+                View
+            </button>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- PRODUCTS -->
+<section id="products" class="section light">
+    <h2>Our Dental Products</h2>
+    <p class="subtitle">Choose your favorite dental care products.</p>
+
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="toothpaste">Toothpaste</button>
+        <button class="filter-btn" data-filter="brush">Toothbrush</button>
+        <button class="filter-btn" data-filter="kids">Kids</button>
+        <button class="filter-btn" data-filter="electric">Electric</button>
+    </div>
+
+    
+
+<div class="product-container">
+
+    <div class="product" data-category="toothpaste">
+        <div class="product-icon">
+            <img src="https://media.istockphoto.com/id/1141442019/photo/very-pretty-girl-with-brown-hair-brushing-her-teeth.jpg?s=612x612&w=0&k=20&c=a2qn70OyF3tbRjYQMZKm0Rj9ePtxmivdmWlKU946rK4=" alt="Fresh Toothpaste">
+        </div>
+        <h3>Fresh Toothpaste</h3>
+        <p>Daily oral cleaning toothpaste.</p>
+        <h4>Rs. 450</h4>
+        <div class="rating">
+            <span class="stars" data-product="1">★★★★★</span>
+            <p>Rate this product</p>
+        </div>
+    </div>
+
+    <div class="product" data-category="brush">
+        <div class="product-icon">
+            <img src="https://plus.unsplash.com/premium_photo-1744142824637-26b832468bc9?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Soft Toothbrush">
+        </div>
+        <h3>Soft Toothbrush</h3>
+        <p>Soft bristles for gentle cleaning.</p>
+        <h4>Rs. 250</h4>
+        <div class="rating">
+            <span class="stars" data-product="2">★★★★★</span>
+            <p>Rate this product</p>
+        </div>
+    </div>
+
+    <div class="product" data-category="kids">
+        <div class="product-icon">
+            <img src="https://plus.unsplash.com/premium_photo-1661868374252-3d506d3e2223?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Kids Toothbrush">
+        </div>
+        <h3>Kids Toothbrush</h3>
+        <p>Colorful toothbrush for children.</p>
+        <h4>Rs. 300</h4>
+        <div class="rating">
+            <span class="stars" data-product="3">★★★★★</span>
+            <p>Rate this product</p>
+        </div>
+    </div>
+
+    <div class="product" data-category="electric">
+        <div class="product-icon">
+            <img src="https://images.unsplash.com/photo-1559592890-6e063fd9f265?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Electric Brush">
+        </div>
+        <h3>Electric Brush</h3>
+        <p>Electric toothbrush for daily cleaning.</p>
+        <h4>Rs. 2500</h4>
+        <div class="rating">
+            <span class="stars" data-product="4">★★★★★</span>
+            <p>Rate this product</p>
+        </div>
+    </div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section">
+    <h2>Our Gallery</h2>
+    <p class="subtitle">A glimpse of dental care and healthy smiles.</p>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1681939278218-a755fb2bf2d3?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Dental care">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1468&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Dental examination">
+        <img src="https://images.unsplash.com/photo-1662837775286-7e6258c7c595?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Dental clinic">
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section light">
+    <h2>About Belleville Dental</h2>
+
+    <div class="about-content">
+        <p>
+            Belleville Dental is an educational dental care portal
+            designed to spread awareness about oral hygiene and
+            dental health.
+
+            Our mission is to provide useful information to students,
+            dental professionals and patients.
+
+            We aim to encourage healthy smiles through education,
+            research and dental care products.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p class="subtitle">Have a question? Send us a message.</p>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <p>📍 Address: Belleville Dental Center</p>
+            <p>📧 Email: info@bellevilledental.com</p>
+            <p>📞 Phone: +92 300 1234567</p>
+        </div>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <input type="text" id="subject" placeholder="Subject" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Book Appointment</button>
+        </form>
+
+    </div>
+</section>
+
+<!-- SITEMAP -->
+<section class="section sitemap">
+    <h2>Site Map</h2>
+    <div class="sitemap-links">
+        <a href="#home">Home</a>
+        <a href="#professional">Professional Education</a>
+        <a href="#patient">Patient Education</a>
+        <a href="#research">Research</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Belleville Dental. All Rights Reserved.</p>
+    <p>Designed for Dental Education & Awareness.</p>
+</footer>
+
+<!-- BOTTOM TICKER -->
+<div class="ticker">
+    <div id="tickerText">
+        Welcome to Belleville Dental |
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
